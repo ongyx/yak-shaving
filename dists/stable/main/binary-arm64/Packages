@@ -1,17 +1,17 @@
 Package: cargo-steel-lib
-Version: 0.8.3~git20261108.498eacf
+Version: 0.8.3~git20261115.d92320e
 Architecture: arm64
 Homepage: https://github.com/mattwparas/steel
 Maintainer: Ong Yong Xin <ongyongxin2020+github@gmail.com>
-Installed-Size: 4519
+Installed-Size: 4525
 Depends: libc6 (>= 2.34)
 Priority: optional
 Section: utils
-Filename: pool/main/c/cargo-steel-lib/cargo-steel-lib_0.8.3~git20261108.498eacf_arm64.deb
-Size: 822808
-SHA256: 401910215513c2684b45380dbecca2f70b2fe9a972f71981e6db551b124138cf
-SHA1: e6891a0f8b600019062e9aa7114df9018d15816c
-MD5sum: 22c2799175b4d031a2bb5c3b7be3749d
+Filename: pool/main/c/cargo-steel-lib/cargo-steel-lib_0.8.3~git20261115.d92320e_arm64.deb
+Size: 825828
+SHA256: c0916f94e8444dec7c5162553f5ac78646144526d7f35bfccfa61319b114fd47
+SHA1: 55af15bc270277d436c73884e34e9682d739d5ee
+MD5sum: dbc54c9a4f96d6c51f246fb249d3a852
 Description: Cargo plugin to build dylib for steel
 
 Package: helix-steel
@@ -34,35 +34,35 @@ MD5sum: 4b7c2979b564d98d2ed108cef3e68afa
 Description: Steel-enabled fork of the post-modern text editor.
 
 Package: steel-forge
-Version: 0.8.3~git20261108.498eacf
+Version: 0.8.3~git20261115.d92320e
 Architecture: arm64
 Homepage: https://github.com/mattwparas/steel
 Maintainer: Ong Yong Xin <ongyongxin2020+github@gmail.com>
-Installed-Size: 94827
+Installed-Size: 94886
 Depends: libc6 (>= 2.34)
 Priority: optional
 Section: utils
-Filename: pool/main/s/steel-forge/steel-forge_0.8.3~git20261108.498eacf_arm64.deb
-Size: 15931904
-SHA256: 3feb43b360aad54439b3b9215c0474e25295ef241a35a63f3187e79f24da78e6
-SHA1: 49b6f66dc942e887a3c3b15b6608f851ed235719
-MD5sum: 8f2d867376abe3dfb2b8f2a951f5c811
+Filename: pool/main/s/steel-forge/steel-forge_0.8.3~git20261115.d92320e_arm64.deb
+Size: 15949856
+SHA256: b8111216183e10ff167bee85f87a6f6f377e71f0990651afc4dffd957db6f746
+SHA1: 1fd55b6225359d7901b019caf607343b6875087f
+MD5sum: c14068e007d59eb903c75db7343bf365
 Description: Package manager for steel
 
 Package: steel-interpreter
-Version: 0.8.3~git20261108.498eacf
+Version: 0.8.3~git20261115.d92320e
 Architecture: arm64
 Homepage: https://github.com/mattwparas/steel
 Maintainer: Ong Yong Xin <ongyongxin2020+github@gmail.com>
-Installed-Size: 63090
+Installed-Size: 63103
 Depends: libc6 (>= 2.34)
 Priority: optional
 Section: utils
-Filename: pool/main/s/steel-interpreter/steel-interpreter_0.8.3~git20261108.498eacf_arm64.deb
-Size: 9603456
-SHA256: e272fcb4448ffc7c97fd5991aac22c22b811ea9a3d61480feb6dc1e652c24510
-SHA1: a2aa30fe4cf2c9d74f00d8f1a5e01e154df20644
-MD5sum: 6463f040d020645d7f71efd159727d4e
+Filename: pool/main/s/steel-interpreter/steel-interpreter_0.8.3~git20261115.d92320e_arm64.deb
+Size: 9614896
+SHA256: 35e15f5732488b2b1dd38fdb861af16e37b07a6d76805eb517bb6edd303c5b7c
+SHA1: 67202439d2d9c7a7c4e49aa06b6b838ac75d61c8
+MD5sum: 95bbca36df8e09f4ac556f278db18fa4
 Description: Steel repl and command line interface
  # Steel
  .
@@ -201,19 +201,19 @@ Description: Steel repl and command line interface
  See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 Package: steel-language-server
-Version: 0.8.3~git20261108.498eacf
+Version: 0.8.3~git20261115.d92320e
 Architecture: arm64
 Homepage: https://github.com/mattwparas/steel
 Maintainer: Ong Yong Xin <ongyongxin2020+github@gmail.com>
-Installed-Size: 60397
+Installed-Size: 60247
 Depends: libc6 (>= 2.34)
 Priority: optional
 Section: utils
-Filename: pool/main/s/steel-language-server/steel-language-server_0.8.3~git20261108.498eacf_arm64.deb
-Size: 9275976
-SHA256: 8a47e36a20f61db0bc0a402f1852d2da7d0e8d671e151debde9dbc5925566b71
-SHA1: 9088a42196258a2e09f8f46e4e7bd0aeb90ad471
-MD5sum: 7760db18c27b9dcf5140fe6e18d4631f
+Filename: pool/main/s/steel-language-server/steel-language-server_0.8.3~git20261115.d92320e_arm64.deb
+Size: 9250592
+SHA256: a0ed3424e7ca634b768b148f31768558ed59aad229302b4f9480ad52d7ac8b4b
+SHA1: 44612f4e824f0f757ab4fd2d96541a50596d7fff
+MD5sum: 79ad7fee8d225d14c5107868843c7369
 Description: Steel language server
  # Steel language server
  .
