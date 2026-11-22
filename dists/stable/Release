@@ -2,28 +2,28 @@ Origin: github.com/ongyx/yak-shaving
 Label: yak shaving
 Suite: stable
 Codename: stable
-Date: Sun, 15 Nov 2026 05:43:49 UTC
+Date: Sun, 22 Nov 2026 05:58:12 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Personal APT repository hosting nightly builds of software I use.
 MD5Sum:
- 2cea86d289f14a3127d743ef97435e70 10233 main/binary-amd64/Packages
- 7ce701fce25c35cf6860598f37b97ca9 4044 main/binary-amd64/Packages.gz
+ a0608d9db99de76415fb43ba034700c0 10233 main/binary-amd64/Packages
+ c4672e86a021ef755d5e44cffc44b8c1 4046 main/binary-amd64/Packages.gz
  5d9d295c2025f7bdb9def01faeccb894 187 main/binary-amd64/Release
- 6e79a3362c51d91e5dafa882bbbcc8b7 10164 main/binary-arm64/Packages
- b95bbea0d9f68a3b796da20447edfdf9 4026 main/binary-arm64/Packages.gz
+ 8c9ef64f11fa169ea818a538f14a3f8d 10164 main/binary-arm64/Packages
+ 9d66893068043d05a415279a09a06ad0 4028 main/binary-arm64/Packages.gz
  2eaea70668848849fefb1493c5b1509f 187 main/binary-arm64/Release
 SHA1:
- f6ab6b00e2d9a28652357afb4940dea9f896da7d 10233 main/binary-amd64/Packages
- 947020e07f18043fcb2bbc5a5b3a7eb3a2bb768f 4044 main/binary-amd64/Packages.gz
+ 85cdbffcc61e5d2508923851b93180016e92f16d 10233 main/binary-amd64/Packages
+ 14e52eb19c0005eb67352aca8d4f5bd46d564a5d 4046 main/binary-amd64/Packages.gz
  38aac7952266fbd98e9e7d0393d8c568518fad85 187 main/binary-amd64/Release
- f183aaf70f70d164566ac2b21726593412dafc50 10164 main/binary-arm64/Packages
- db5386c7596bca2483a049adaa51d5a8c863cbf5 4026 main/binary-arm64/Packages.gz
+ 7b240fd279e967c8172f80b774888011e7fb2541 10164 main/binary-arm64/Packages
+ e3c4c8230d8798333671b9ae0eb96f6c151c700b 4028 main/binary-arm64/Packages.gz
  16a23c05c6e48d622be0ef180e284c930f5d75f4 187 main/binary-arm64/Release
 SHA256:
- 637e6d9eb69acca9642a8bae50115d47a092ebc35f624c782f11315f3941dfd2 10233 main/binary-amd64/Packages
- 43d85e7ea22ae8dcb58ea21c5d3d4c0d3c0a5d212163c57266251029f694ba18 4044 main/binary-amd64/Packages.gz
+ cc2e6c67f6b4264f14d3bce5a13a668c45443df4e7dafffc397725d44927bfbe 10233 main/binary-amd64/Packages
+ 0c5c7b85a6a2496a6a74b1273edac0b9262bd1cf257f053bf25838e89865a2cc 4046 main/binary-amd64/Packages.gz
  c50337e8fb932bf3d404679c88a7a5dc93fdf690b69c9a17a1ac67cb96f2d008 187 main/binary-amd64/Release
- fade4c14a06ff7d22636238a64cc1e860b3ea7a0b9b4f4c11a225dca96a2d529 10164 main/binary-arm64/Packages
- 7de89d1ce51998eb1f62417bd590d84d2568e6f7efcdcc3ef0ad0a169c327fe4 4026 main/binary-arm64/Packages.gz
+ 878ca91bc8772e53fe7f95f4ba1cb99547c2013b8e6cceb56902a6eb74099faa 10164 main/binary-arm64/Packages
+ 4e2579ed8c5a2ab82abcbedf36fa6dee37a0403e3699b7a0017f06ff613576fa 4028 main/binary-arm64/Packages.gz
  4f14e6632fb165fa96c31f4434531ac7b56ad573147c505512c5b7cc25f0d154 187 main/binary-arm64/Release
