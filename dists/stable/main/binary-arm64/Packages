@@ -15,22 +15,22 @@ MD5sum: acdaedd88bb3cdd7269f1db50f73be01
 Description: Cargo plugin to build dylib for steel
 
 Package: helix-steel
-Version: 25.7.1~git20261122.424add1
+Version: 25.7.1~git20261206.8c381ba
 Architecture: arm64
 Homepage: https://helix-editor.com
 Maintainer: Ong Yong Xin <ongyongxin2020+github@gmail.com>
-Installed-Size: 281876
+Installed-Size: 282120
 Depends: libc6 (>= 2.17), libc6 (>= 2.34), libstdc++6 (>= 5), libstdc++6 (>= 5.2)
 Suggests: steel-forge, steel-interpreter, steel-language-server
 Conflicts: hx
 Provides: editor
 Priority: optional
 Section: utils
-Filename: pool/main/h/helix-steel/helix-steel_25.7.1~git20261122.424add1_arm64.deb
-Size: 20073580
-SHA256: 60c6f016a24f09dc9051ebe492f7af4c2a2e8491c8683cc385e976b5519938e3
-SHA1: 63927e44e18eb135000ec26f4c04f3049c56fccf
-MD5sum: f4df01c362b9d0bd67ad5e9835704bad
+Filename: pool/main/h/helix-steel/helix-steel_25.7.1~git20261206.8c381ba_arm64.deb
+Size: 20158256
+SHA256: 05a667adf0d62128998d3d89ee7fc06ab6f8993b6e9802665f2baa27f69fcd0e
+SHA1: 34f22a7c20febb24aea19bea98fb63e4efb31180
+MD5sum: c29f3af4d949274f9da29da1ae45e3b6
 Description: Steel-enabled fork of the post-modern text editor.
 
 Package: steel-forge

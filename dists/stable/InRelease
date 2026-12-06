@@ -5,44 +5,44 @@ Origin: github.com/ongyx/yak-shaving
 Label: yak shaving
 Suite: stable
 Codename: stable
-Date: Sun, 22 Nov 2026 05:58:12 UTC
+Date: Sun, 06 Dec 2026 06:45:31 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Personal APT repository hosting nightly builds of software I use.
 MD5Sum:
- a0608d9db99de76415fb43ba034700c0 10233 main/binary-amd64/Packages
- c4672e86a021ef755d5e44cffc44b8c1 4046 main/binary-amd64/Packages.gz
+ b16b98af8ccaa10c9cc497b028a7ca74 10233 main/binary-amd64/Packages
+ c8bf96bcc1ac6cef7bb4c525ed99b1eb 4044 main/binary-amd64/Packages.gz
  5d9d295c2025f7bdb9def01faeccb894 187 main/binary-amd64/Release
- 8c9ef64f11fa169ea818a538f14a3f8d 10164 main/binary-arm64/Packages
- 9d66893068043d05a415279a09a06ad0 4028 main/binary-arm64/Packages.gz
+ 9c90bf084966642f8061b42d90eda2b2 10164 main/binary-arm64/Packages
+ 9f15abbb3f3ddea0a5a79e8326ed0c6a 4026 main/binary-arm64/Packages.gz
  2eaea70668848849fefb1493c5b1509f 187 main/binary-arm64/Release
 SHA1:
- 85cdbffcc61e5d2508923851b93180016e92f16d 10233 main/binary-amd64/Packages
- 14e52eb19c0005eb67352aca8d4f5bd46d564a5d 4046 main/binary-amd64/Packages.gz
+ e5fe49146b493d0f13f19f36b8c8415ff60f53c9 10233 main/binary-amd64/Packages
+ 86202c7f213a31460ab40d2094713bcf7f6d5997 4044 main/binary-amd64/Packages.gz
  38aac7952266fbd98e9e7d0393d8c568518fad85 187 main/binary-amd64/Release
- 7b240fd279e967c8172f80b774888011e7fb2541 10164 main/binary-arm64/Packages
- e3c4c8230d8798333671b9ae0eb96f6c151c700b 4028 main/binary-arm64/Packages.gz
+ 8dff226b5e54cab9b6b08dfdb1aaa487eec45316 10164 main/binary-arm64/Packages
+ b8fc23a979049741530a53408ac924ad84a6f0ec 4026 main/binary-arm64/Packages.gz
  16a23c05c6e48d622be0ef180e284c930f5d75f4 187 main/binary-arm64/Release
 SHA256:
- cc2e6c67f6b4264f14d3bce5a13a668c45443df4e7dafffc397725d44927bfbe 10233 main/binary-amd64/Packages
- 0c5c7b85a6a2496a6a74b1273edac0b9262bd1cf257f053bf25838e89865a2cc 4046 main/binary-amd64/Packages.gz
+ cbc0b4d8ee5ea8b41a9d8acb9909543f4fcb4a86762c0f5a2d7efe2eb24a8fdf 10233 main/binary-amd64/Packages
+ 332c83a67e2c7d107dac22abb4b8c0502383bbf868d96fc8831d53c506584c3f 4044 main/binary-amd64/Packages.gz
  c50337e8fb932bf3d404679c88a7a5dc93fdf690b69c9a17a1ac67cb96f2d008 187 main/binary-amd64/Release
- 878ca91bc8772e53fe7f95f4ba1cb99547c2013b8e6cceb56902a6eb74099faa 10164 main/binary-arm64/Packages
- 4e2579ed8c5a2ab82abcbedf36fa6dee37a0403e3699b7a0017f06ff613576fa 4028 main/binary-arm64/Packages.gz
+ bfcc86868c0a15a1c02f720b496c04b8f9fca5cdbca057dd0b870eb47e68b23f 10164 main/binary-arm64/Packages
+ cf305e03392e6555c8916eeba2a44cc00914ae542928839278e4341212f8ad0c 4026 main/binary-arm64/Packages.gz
  4f14e6632fb165fa96c31f4434531ac7b56ad573147c505512c5b7cc25f0d154 187 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEA1wQZQWJoYfdS9OHu2jsDfVEC7MFAmsChHQACgkQu2jsDfVE
-C7PNqg/+LR1AjCnMvyy9P0vMzEmTmDcX/m55j4nOmBhQMy0eT8XsOoC1j7nV5Lc8
-kjft0mLkKBgk+pAs+lPDXVjSfOkt1z+Ht0h4jTyf/b2zDdInJgfQq4W/XN2yAM08
-wguNXTHP4tlM3F0AfQ/4rBNBdtXaKYrjlD/mgy3ozwp5V0gq4n+LYNwPnyvqk71a
-ky4i4ryUFbXmdsBCKZoQ/axhz24eQu+OEFB99iIFg0QbPea5z1gTwY4JsxrZabNV
-UKzGKXXO34Sq5teYvPweTMcxvQjvfx7VT/+/u/bbOynrutL7B4suwGCYJtq0+ke2
-Wh4jgFgDM53kiU0zt1A7QT/3wWiVWnGAOXfC8T83MHpO4ok0IuCxUXNs84kKqG1v
-LQLsJ0EfBNid6zNyxV9Z/oYtnh15ZBusLHTP6DMXt8EjoB2CqLXAJIUhOlisJwMJ
-d752uxZ5BE0Wa8Iaa8I7kBtWav7PTQgZaYDQhpfabBT353+i3AFb85dAk8z2v4D5
-+RJoh08+QOIS5kiTrz0ij5nHZlOSEqhDE49whPKEKFwjM3bpFmANLCuAABBgZ50m
-0QNh5QL2JAtD+uj+zLITFqCXA/ktfHSSwyK0KiVY46i52aiUrX9pyY883r9jYlHR
-IZHjWLXYZjQap/7D73AkpZvmKByortU1wH8qB4HA2T5bGTmCTGk=
-=zA/Z
+iQIzBAEBCgAdFiEEA1wQZQWJoYfdS9OHu2jsDfVEC7MFAmsVBIsACgkQu2jsDfVE
+C7Pkqg/9Ek/xBuTMioD9Mozc5qqIqqPDJCESQdjDXV7R7qrf5G9rbLx/ySSidpFE
+2LizDrlJDWdVWdpqU5SJSuGtuaOmYwGC02bayDEkEjSZMUUmOUF49R9aXbFyrQVk
+ct1ewWFvmUceuRZuojroKIZabGaFqI0769OPMthZgnlqNTGSd1/Kc92ClFc722Kj
+Y13WlZXuiWqS11S0NSkaOnb+5r7I5WZmrChzFmT0+5VcazChzBh33xS70zaaV5Mx
+9SOjwOQxlqVJzDO3zsI1y2TFW2npTIP3h7vvp4gYPHxjV67brw5DHAu6ep8UPYwf
+RgqVHGO9wnwHLcbWkVTuW5lxvfj1n5MdHJL/xrMgDvxkYFNpYy3fl8yPKtMPmJH8
+WALCfERFt51xMNDJF44+UrViu8DFFz9ESA0CTfeDUzxxdhcrdHy4t3ONapkgchnr
+sZ+4sleIgYNnU2QblUKyfsHnnINQE9wcj677ulG13W5GRHcTp5Y7ZQ3SlhAQ/6Dr
+P7RQi7yXILS2HAAm38Gc4YOKp5GEbpFw6+iqECnAVHqclpr8EJf1SFtEw1fVuiwq
+QKUdQxg8IUixnK7j6nPIibDUvtvUbEq3ChxKm3wJuP2jqnrtdEqtMsWpbng7U0m2
+8yNBvLRliOcoa619faMGrspsoR6WEdV6mMAytPrfi6lzt1GedOU=
+=lMpF
 -----END PGP SIGNATURE-----
